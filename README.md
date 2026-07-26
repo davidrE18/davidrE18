@@ -134,7 +134,7 @@ and intelligent assistant concepts.
 - Reusable AI patterns
 
 
-### 🏗️ Enterprise Data Mesh Blueprint Beta
+### 🏗️ [Enterprise Data Mesh Blueprint (Beta)](https://meshforge-enterprise-production.up.railway.app/)
 
 A simulated enterprise architecture for designing governed data products across
 Commercial, Finance, Supply Chain and Human Resources domains.
